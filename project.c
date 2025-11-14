@@ -20,7 +20,7 @@ void billingSystem();
 
 int main() {
     int choice;
-
+    printf("sayon change\n");
     while (1) {
         printf("\n====== MAIN MENU ======\n");
         printf("1. Add Stock\n");
